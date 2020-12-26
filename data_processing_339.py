@@ -1,5 +1,6 @@
-import csv
-rows = [['Name','Score'], ['Alice',95], ['Bob',88]]
-with open('scores.csv','w',newline='',encoding='utf-8') as f:
-    csv.writer(f).writerows(rows)
-print('Wrote scores.csv')
+import os
+f = input("File: ")
+if os.path.exists(f):
+    print("Size:", os.path.getsize(f), "bytes")
+else:
+    print("File not found.")

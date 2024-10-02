@@ -1,5 +1,7 @@
 import json
-data = {'name': input('Name: '), 'age': int(input('Age: '))}
-with open('data.json', 'w', encoding='utf-8') as f:
-    json.dump(data, f, ensure_ascii=False, indent=2)
-print('Saved to data.json')
+todos = []
+for _ in range(3):
+    todos.append({'task': input('Task: '), 'done': False})
+with open('todos.json','w',encoding='utf-8') as f:
+    json.dump(todos,f,ensure_ascii=False,indent=2)
+print('Saved todos.json')
